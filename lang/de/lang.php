@@ -285,6 +285,7 @@ return [
         'ignore_query_parameters' => 'Ignoriere Query-Parameter [ignore_query_parameters] (1 = ja, 0 = nein [Standard])',
         'ignore_case' => 'Ignoriere Gross-/Kleinschreibung [ignore_case] (1 = ja, 0 = nein [Standard])',
         'ignore_trailing_slash' => 'Schrägstrich am Ende ignorieren [ignore_trailing_slash] (1 = ja, 0 = nein [Standard])',
+        'keep_querystring' => 'Abfragezeichenfolge erben [keep_querystring] (1 = ja, 0 = nein [Standard])',
         'test_lab' => 'TestLab [test_lab] (1 = aktiviere Test Lab, 0 = deaktiviere TestLab [Standard])',
         'test_lab_path' => 'TestLab Pfad [test_lab_path] (Benötigt, wenn Art = "placeholders")',
         'system' => 'System [system] (1 = Vom System erstellt, 0 = Vom Benutzer erstellt [Standard])',

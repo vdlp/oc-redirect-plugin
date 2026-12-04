@@ -282,6 +282,7 @@ return [
         'ignore_query_parameters' => 'Ignore Query Parameters [ignore_query_parameters] (1 = ignore query parameters, 0 = include query parameters [default])',
         'ignore_case' => 'Игнорировать регистр [ignore_case] (1 = да, 0 = нет [по-умолчанию])',
         'ignore_trailing_slash' => 'Игнорировать завершающие слэши[ignore_trailing_slash] (1 = да, 0 = нет [по-умолчанию])',
+        'keep_querystring' => 'Наследовать строку запроса [keep_querystring] (1 = да, 0 = нет [по-умолчанию])',
         'test_lab' => 'TestLab [test_lab] (1 = TestLab включен, 0 = TestLab выключен [default])',
         'test_lab_path' => 'TestLab path [test_lab_path] (требуется, если match_type = placeholders)',
         'system' => 'System [system] (1 = система сгенерировала редирект, 0 = пользователь создал редирект [по-умолчанию])',

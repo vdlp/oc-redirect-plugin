@@ -286,6 +286,7 @@ return [
         'ignore_query_parameters' => 'Ignoruj parametry zapytania [ignore_query_parameters] (1 = tak, 0 = nie [domyślne])',
         'ignore_case' => 'Ignoruj wielkość liter [ignore_case] (1 = tak, 0 = nie [domyślne])',
         'ignore_trailing_slash' => 'Ignoruj końcowe ukośniki [ignore_trailing_slash] (1 = tak, 0 = nie [domyślne])',
+        'keep_querystring' => 'Dziedzicz ciąg zapytania [keep_querystring] (1 = tak, 0 = nie [domyślne])',
         'test_lab' => 'Test Lab [test_lab] (1 = włącz Test Lab, 0 = wyłącz TestLab [domyślne])',
         'test_lab_path' => 'Ścieżka Test Lab [test_lab_path] (wymagane jeśli match_type = placeholders)',
         'system' => 'System [system] (1 = przekierowanie wygenerowane przez system, 0 = przekierowanie wygenerowane przez użytkownika [domyślne])',

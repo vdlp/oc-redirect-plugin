@@ -286,6 +286,7 @@ return [
         'ignore_query_parameters' => 'Ignore Query Parameters [ignore_query_parameters] (1 = yes, 0 = no [default])',
         'ignore_case' => 'Ignore Case [ignore_case] (1 = yes, 0 = no [default])',
         'ignore_trailing_slash' => 'Ignore Trailing Slashes [ignore_trailing_slash] (1 = yes, 0 = no [default])',
+        'keep_querystring' => 'Inherit Querystring [keep_querystring] (1 = yes, 0 = no [default])',
         'test_lab' => 'Test Lab [test_lab] (1 = enable Test Lab, 0 = disable TestLab [standaard])',
         'test_lab_path' => 'Test Lab path [test_lab_path] (verplicht als match_type = placeholders)',
         'system' => 'System [system] (1 = system generated redirect, 0 = user generated redirect [standaard])',

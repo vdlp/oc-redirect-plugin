@@ -285,6 +285,7 @@ return [
         'ignore_query_parameters' => 'Ignorar parámetros de consulta [ignore_query_parameters] (1 = sí, 0 = no [por defecto])',
         'ignore_case' => 'Ignorar Caso [ignorar_caso] (1 = sí, 0 = no [por defecto])',
         'ignore_trailing_slash' => 'Ignorar las barras de arrastre [ignore_trailing_slash] (1 = sí, 0 = no [por defecto])',
+        'keep_querystring' => 'Heredar cadena de consulta [keep_querystring] (1 = sí, 0 = no [por defecto])',
         'test_lab' => 'Laboratorio de pruebas [test_lab] (1 = activar el laboratorio de pruebas, 0 = desactivar el laboratorio de pruebas [por defecto])',
         'test_lab_path' => 'Ruta de laboratorio de prueba [ruta_de_laboratorio de prueba] (requerida si match_type = marcadores de posición)',
         'system' => 'Sistema [sistema] (1 = redirección generada por el sistema, 0 = redirección generada por el usuario [por defecto])',
